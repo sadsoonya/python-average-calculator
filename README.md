@@ -22,7 +22,7 @@ Python Average Calculator — это небольшой программный �
 
 ```text
 python-average-calculator/
-│
+│ 
 ├── main.py
 ├── README.md
 └── .gitignore
