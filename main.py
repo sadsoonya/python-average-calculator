@@ -17,6 +17,5 @@ def main():
     else:
         print("Список пуст")
 
-
 if __name__ == "__main__":
     main()
